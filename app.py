@@ -36,7 +36,7 @@ st.dataframe(df)
 
 # 4. Check dataset
 if len(train_data) != 18:
-    st.error("Training dataset must contain 20 posts.")
+    st.error("Training dataset must contain 18 posts.")
     st.stop()
 
 if len(demo_data) != 2:
